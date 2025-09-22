@@ -1,0 +1,5 @@
+require("setup")
+require("keymap")
+require("autocmd")
+require("plugins.init")
+require("ui")
